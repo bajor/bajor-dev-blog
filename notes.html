@@ -14,9 +14,6 @@ permalink: /notes/
     {% else %}
     {{ note.title | escape }} <span class="note-meta">(Coming soon)</span>
     {% endif %}
-    {% if note.tags.size > 0 %}
-    <span class="note-meta">({{ note.tags | join: ', ' | escape }})</span>
-    {% endif %}
   </li>
   {% endfor %}
 </ul>
