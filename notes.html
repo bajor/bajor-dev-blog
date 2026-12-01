@@ -6,17 +6,9 @@ permalink: /notes/
 <a href="{{ '/' | relative_url }}">Back to home</a>
 <h1>{{ page.title }}</h1>
 
-{% assign tags = site.data.notes | map: 'tags' | compact | uniq | sort %}
-<div class="note-filters" role="group" aria-label="Filter notes by tag" hidden>
-  <button type="button" data-tag="" aria-pressed="true">All</button>
-  {% for tag in tags %}
-  <button type="button" data-tag="{{ tag | escape }}" aria-pressed="false">{{ tag | escape }}</button>
-  {% endfor %}
-</div>
-
-<ul class="notes-list">
+<ul>
   {% for note in site.data.notes %}
-  <li data-tags="{{ note.tags | jsonify | escape }}">
+  <li>
     {% if note.url %}
     <a href="{{ note.url | escape }}">{{ note.title | escape }}</a>
     {% else %}
@@ -28,5 +20,3 @@ permalink: /notes/
   </li>
   {% endfor %}
 </ul>
-
-<script src="{{ '/assets/js/notes.js' | relative_url }}" defer></script>
