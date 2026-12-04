@@ -11,6 +11,7 @@ permalink: /ai-reports/
   <li>
     {% if report.url %}
     <a href="{{ report.url | escape }}">{{ report.title | escape }}</a>
+    {% if report.language %}<span class="note-meta">({{ report.language | escape }})</span>{% endif %}
     {% else %}
     {{ report.title | escape }} <span class="note-meta">(Coming soon)</span>
     {% endif %}
