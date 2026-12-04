@@ -1,0 +1,19 @@
+---
+layout: default
+title: AI reports
+permalink: /ai-reports/
+---
+<a href="{{ '/' | relative_url }}">Back to home</a>
+<h1>{{ page.title }}</h1>
+
+<ul>
+  {% for report in site.data.ai_reports %}
+  <li>
+    {% if report.url %}
+    <a href="{{ report.url | escape }}">{{ report.title | escape }}</a>
+    {% else %}
+    {{ report.title | escape }} <span class="note-meta">(Coming soon)</span>
+    {% endif %}
+  </li>
+  {% endfor %}
+</ul>
