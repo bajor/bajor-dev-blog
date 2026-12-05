@@ -1,3 +1,6 @@
 - title: Silniki inference open source
   url: https://bajor.github.io/open-source-inference-engines/
   language: Polish
+- title: "Limity unpolar R1: gdzie są, skąd się biorą i co z nimi zrobić"
+  url: https://bajor.github.io/unpolar-performance/
+  language: Polish
